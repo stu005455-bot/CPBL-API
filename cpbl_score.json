@@ -1,8 +1,8 @@
 {
-    "date": "2026/12/12",
+    "date": "2026/12/13",
     "games": [
         {
-            "status": "發生錯誤: HTTPSConnectionPool(host='www.cpbl.com.tw', port=443): Read timed out. (read timeout=10)"
+            "status": "爬蟲在國外雲端被中職阻擋了！"
         }
     ]
 }
